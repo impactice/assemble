@@ -1,0 +1,1 @@
+Put kanana-1.5-2.1b-instruct-2505-Q4_K_M.gguf (from the GitHub Release) here.

@@ -1,0 +1,2 @@
+Unzip llama-*-bin-win-vulkan-x64.zip (from the GitHub Release) here.
+llama-server.exe must end up directly in this folder.
